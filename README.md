@@ -1,4 +1,4 @@
-**[Goodreads Scraper](https://apify.com/dz_omar/goodreads-scraper?fpr=smcx63)** exports **Goodreads books** from any **book, author, Listopia list, genre, shelf or series** link: title, every author with their role, **average rating, ratings count, reviews count and star distribution**, genres, pages, format, **ISBN / ISBN13 / ASIN**, language, publisher, publication and first-published dates, series, awards, characters, places, description and cover, plus **author profiles**. Paste the links and press Start.
+**[Goodreads Scraper](https://apify.com/dz_omar/goodreads-scraper?fpr=smcx63)** exports **Goodreads books** from any **book, author, Listopia list, genre, shelf or series** link: title, every author with their role, **average rating, ratings count, reviews count and star distribution**, genres, pages, format, **ISBN / ISBN13 / ASIN**, language, publisher, publication and first-published dates, series, awards, characters, places, description and cover, plus **author profiles**. Paste the links and press Start. **1,000 books cost $0.10, Apify usage included.**
 
 Perfect for **publishers and literary agents**, **booksellers and e-commerce teams**, **book marketers**, **researchers and data scientists** and **app builders** who need clean, complete Goodreads data for catalogs, market research, recommendations and trend tracking.
 
@@ -39,15 +39,14 @@ Running it on Apify gives you **API access**, **scheduling**, **monitoring** and
 
 ## How much does it cost to scrape Goodreads?
 
-The Actor uses **pay-per-event pricing**: you pay for the results delivered to your dataset, and the platform usage (compute and proxy) is included.
+**1,000 books cost $0.10, Apify's platform usage included.** You pay only for what you receive, plus $0.00005 for each run.
 
-| Event | FREE | BRONZE | SILVER | GOLD |
+| Price per 1,000 | No paid plan | Starter | Scale | Business and higher |
 |---|---|---|---|---|
-| Book (one book row) | $0.002 | $0.0018 | $0.0016 | $0.0015 |
-| Author profile (one author row, author links only) | $0.002 | $0.002 | $0.002 | $0.002 |
-| Run start | $0.005 | $0.005 | $0.005 | $0.005 |
+| Book (one book row) | $0.10 | $0.10 | $0.09 | $0.08 |
+| Author profile (one author row, author links only) | $0.10 | $0.10 | $0.09 | $0.08 |
 
-- **1,000 books** cost **$2.00** on FREE and **$1.50** on GOLD (+ the run start).
+- **Example:** 5,000 books cost about **$0.50**, or **$0.40** on Business.
 - Duplicates, notice and error rows and anything that could not be delivered are never charged.
 - Set the run's **Maximum cost per run** to cap what a run may spend; the run stops cleanly at that limit and keeps everything delivered.
 - Test with **Max books per link** set to `10` first.
